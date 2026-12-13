@@ -1,4 +1,4 @@
-# Knapsack Player Selection – Dynamic Programming vs Greedy
+# Knapsack Player Picker – Dynamic Programming vs Greedy
 
 AIE 303 – Assignment 2
 
