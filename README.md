@@ -1,4 +1,4 @@
-# Quality Player Selection – Dynamic Programming vs Greedy
+# Knapsack Player Selection – Dynamic Programming vs Greedy
 
 AIE 303 – Assignment 2
 
